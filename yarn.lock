@@ -2057,14 +2057,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/ncc@npm:^0.38.0":
-  version: 0.38.4
-  resolution: "@vercel/ncc@npm:0.38.4"
+"@vercel/ncc@npm:^0.45.0":
+  version: 0.45.1
+  resolution: "@vercel/ncc@npm:0.45.1"
   dependencies:
     node-gyp: "npm:latest"
   bin:
     ncc: dist/ncc/cli.js
-  checksum: 10/06561fb3fd46c4db525ea1c9f39b7982e449e9a1995e94d8f5b876c939147c31dba0ca5ffaed4b30ebc6782ffbde531b3f01658996bdaaecb3928df5b1aec155
+  checksum: 10/ac5c07463c92c415fc23f826263164ee25bda5f148f80e6a80e0d575a67c89b6553bf7ff58e38da142a60df51fba48cfec148b43f2d1a52372dbf2ee8a5f4e5b
   languageName: node
   linkType: hard
 
@@ -5869,7 +5869,7 @@ __metadata:
     "@types/react": "npm:^18.0.0"
     "@typescript-eslint/eslint-plugin": "npm:^6.0.0"
     "@typescript-eslint/parser": "npm:^6.0.0"
-    "@vercel/ncc": "npm:^0.38.0"
+    "@vercel/ncc": "npm:^0.45.0"
     chalk: "npm:^4.0.0"
     eslint: "npm:^8.0.0"
     eslint-config-prettier: "npm:^10.0.0"
